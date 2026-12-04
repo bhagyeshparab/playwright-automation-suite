@@ -29,8 +29,8 @@ test('Client App Login', async ({page})=>
     }
 
     await page.locator("[routerlink*='cart']").click();
-    await page.locator("div li").first().waitFor();
-
+   // await page.locator("div li").first().waitFor();
+    await page.locator(".cartSection").first().waitFor();
 
     const bool = page.locator(`h3:has-text("${productName}")`).isVisible();
     expect(bool).toBeTruthy();
