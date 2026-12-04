@@ -1,3 +1,7 @@
+// Sandbox banner visibility with API Mocking
+//What you are testing: The sandbox warning banner on the Events page only appears when more than 5 events are loaded. You will use Playwright's route interception to mock the API response — no real data needed.
+
+
 const { test, expect } = require('@playwright/test');
 
 const BASE_URL = "https://eventhub.rahulshettyacademy.com";
